@@ -1,0 +1,20 @@
+```python
+import random
+
+students = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eve']
+
+random_student = random.choice(students)
+print(f"The chosen student is: {random_student}")
+
+random.shuffle(students)
+print(f"The shuffled student list is: {students}")
+
+random_number = random.randint(1, 100)
+print(f"A random number between 1 and 100 is: {random_number}")
+
+random_float = random.uniform(0.0, 1.0)
+print(f"A random float between 0 and 1 is: {random_float}")
+
+random_bool = random.choice([True, False])
+print(f"A random boolean value is: {random_bool}")
+```
